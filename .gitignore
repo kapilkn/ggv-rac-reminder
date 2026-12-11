@@ -1,0 +1,23 @@
+# Real names and addresses. These two are the whole reason this repository can
+# be public: everything identifying a real person lives in them, and nowhere
+# else. Templates for both are committed. Do not remove these lines.
+Config.gs
+supervisors.json
+
+# The register itself: scholars' names, supervisors' addresses, departmental
+# records.
+*.xlsx
+*.xls
+*.csv
+~$*
+
+# Generated deliverables and drafts (the drafted letter names scholars).
+*.docx
+*.pdf
+mail_to_coordinator.txt
+
+# Local noise
+.DS_Store
+__pycache__/
+*.pyc
+*.bak
